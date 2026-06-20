@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>21-Day Indian Weight Loss Plan</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&display=swap');
+
+  :root {
+    --saffron: #F4A623;
+    --deep-green: #1B4332;
+    --leaf: #2D6A4F;
+    --cream: #FEF9EE;
+    --warm-white: #FFFDF7;
+    --clay: #C1440E;
+    --gold: #D4A017;
+    --text: #1A1A1A;
+    --muted: #5A5A5A;
+    --border: #E8DFC8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, var(--deep-green) 0%, var(--leaf) 60%, #40916C 100%);
+    color: white;
+    padding: 60px 24px 80px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, rgba(244,166,35,0.25) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: -40px;
+    width: 250px; height: 250px;
+    background: radial-gradient(circle, rgba(244,166,35,0.15) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .badge {
+    display: inline-block;
+    background: var(--saffron);
+    color: var(--deep-green);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.2rem, 6vw, 3.8rem);
+    font-weight: 900;
+    line-height: 1.15;
+    margin-bottom: 16px;
+    position: relative;
+  }
+  .hero h1 span { color: var(--saffron); }
+  .hero p {
+    font-size: 1.05rem;
+    opacity: 0.88;
+    max-width: 560px;
+    margin: 0 auto 32px;
+    font-weight: 300;
+  }
+  .hero-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    position: relative;
+  }
+  .pill {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    backdrop-filter: blur(4px);
+  }
+  .pill::before { margin-right: 6px; }
+
+  /* PROMISE STRIP */
+  .promise-strip {
+    background: var(--saffron);
+    padding: 18px 24px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  .promise-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--deep-green);
+  }
+  .promise-item .icon { font-size: 1.1rem; }
+
+  /* SECTIONS */
+  .section { padding: 60px 24px; max-width: 900px; margin: 0 auto; }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    font-weight: 700;
+    color: var(--deep-green);
+    margin-bottom: 8px;
+  }
+  .section-sub {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 36px;
+  }
+  .divider {
+    width: 48px; height: 3px;
+    background: var(--saffron);
+    margin-bottom: 10px;
+    border-radius: 2px;
+  }
+
+  /* RULES */
+  .rules-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  .rule-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    position: relative;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .rule-card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+  .rule-emoji { font-size: 2rem; margin-bottom: 12px; display: block; }
+  .rule-card h3 { font-size: 1rem; font-weight: 600; color: var(--deep-green); margin-bottom: 6px; }
+  .rule-card p { font-size: 0.88rem; color: var(--muted); line-height: 1.55; }
+
+  /* WEEK TABS */
+  .tabs { display: flex; gap: 8px; margin-bottom: 28px; flex-wrap: wrap; }
+  .tab {
+    padding: 10px 22px;
+    border-radius: 30px;
+    border: 2px solid var(--border);
+    background: white;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: var(--muted);
+  }
+  .tab.active, .tab:hover {
+    background: var(--deep-green);
+    border-color: var(--deep-green);
+    color: white;
+  }
+
+  /* DAY PLAN */
+  .week-content { display: none; }
+  .week-content.active { display: block; }
+
+  .day-grid {
+    display: grid;
+    gap: 16px;
+  }
+  .day-card {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+  }
+  .day-header {
+    background: var(--deep-green);
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .day-header h3 { font-size: 0.95rem; font-weight: 600; }
+  .day-tag {
+    background: var(--saffron);
+    color: var(--deep-green);
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 10px;
+  }
+  .meals {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 0;
+  }
+  .meal {
+    padding: 16px 18px;
+    border-right: 1px solid var(--border);
+  }
+  .meal:last-child { border-right: none; }
+  .meal-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--saffron);
+    margin-bottom: 6px;
+  }
+  .meal-name {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .meal-desc { font-size: 0.78rem; color: var(--muted); }
+
+  /* TIP BANNER */
+  .tip-banner {
+    background: linear-gradient(135deg, #FFF8E7 0%, #FEF2C0 100%);
+    border: 1px solid #F0D875;
+    border-left: 4px solid var(--saffron);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-top: 24px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .tip-icon { font-size: 1.3rem; flex-shrink: 0; margin-top: 2px; }
+  .tip-banner strong { font-size: 0.9rem; color: var(--clay); display: block; margin-bottom: 4px; }
+  .tip-banner p { font-size: 0.84rem; color: #6B5010; }
+
+  /* FOODS SECTION */
+  .foods-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .foods-col {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+  }
+  .foods-col-header {
+    padding: 16px 20px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .green-header { background: #ECFDF5; color: var(--leaf); }
+  .red-header { background: #FEF2F2; color: #B91C1C; }
+  .foods-list { padding: 16px 20px; }
+  .food-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.87rem;
+    color: var(--text);
+  }
+  .food-item:last-child { border-bottom: none; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+  .green-dot { background: var(--leaf); }
+  .red-dot { background: #EF4444; }
+
+  /* WATER & MOVEMENT */
+  .lifestyle-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+  .ls-card {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    padding: 26px 22px;
+    text-align: center;
+  }
+  .ls-icon { font-size: 2.2rem; margin-bottom: 12px; }
+  .ls-card h3 { font-size: 1rem; font-weight: 700; color: var(--deep-green); margin-bottom: 8px; }
+  .ls-card p { font-size: 0.84rem; color: var(--muted); line-height: 1.55; }
+
+  /* PROGRESS */
+  .weeks-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 0;
+  }
+  .week-strip-card {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    padding: 24px 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .week-strip-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 100%; height: 4px;
+    background: var(--saffron);
+  }
+  .wk-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--border);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .wk-title { font-size: 1rem; font-weight: 700; color: var(--deep-green); margin-bottom: 8px; }
+  .wk-desc { font-size: 0.83rem; color: var(--muted); line-height: 1.55; }
+
+  /* FOOTER */
+  footer {
+    background: var(--deep-green);
+    color: rgba(255,255,255,0.75);
+    text-align: center;
+    padding: 40px 24px;
+    font-size: 0.83rem;
+  }
+  footer strong { color: white; display: block; font-size: 1rem; margin-bottom: 6px; }
+
+  /* SEPARATOR */
+  .sep { height: 1px; background: var(--border); max-width: 900px; margin: 0 auto; }
+
+  @media (max-width: 600px) {
+    .foods-grid { grid-template-columns: 1fr; }
+    .weeks-strip { grid-template-columns: 1fr; }
+    .meals { grid-template-columns: 1fr 1fr; }
+    .promise-strip { gap: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="badge">✦ Your Personal Plan ✦</div>
+  <h1>Lose Weight in <span>21 Days</span><br>Without Giving Up Your Food</h1>
+  <p>A simple, effective Indian diet plan — keep your roti, rice, chai & coffee. No gym. No starvation. Just smart eating.</p>
+  <div class="hero-pills">
+    <span class="pill">🫓 Roti Allowed</span>
+    <span class="pill">🍚 Rice Allowed</span>
+    <span class="pill">☕ Chai & Coffee OK</span>
+    <span class="pill">🏠 No Gym Needed</span>
+    <span class="pill">💰 Budget Friendly</span>
+  </div>
+</div>
+
+<!-- PROMISE STRIP -->
+<div class="promise-strip">
+  <div class="promise-item"><span class="icon">⚡</span> Burn Fat Naturally</div>
+  <div class="promise-item"><span class="icon">🥗</span> Real Indian Food</div>
+  <div class="promise-item"><span class="icon">🕐</span> Only 21 Days</div>
+  <div class="promise-item"><span class="icon">💪</span> No Exercise Required</div>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="section">
+  <div class="divider"></div>
+  <h2 class="section-title">The 5 Golden Rules</h2>
+  <p class="section-sub">Follow these simple rules every day — that's the entire secret.</p>
+  <div class="rules-grid">
+    <div class="rule-card">
+      <span class="rule-emoji">⏰</span>
+      <h3>Eat on Time</h3>
+      <p>Breakfast by 9 AM, lunch by 1:30 PM, dinner by 7:30 PM. Your body burns fat when meals are timed.</p>
+    </div>
+    <div class="rule-card">
+      <span class="rule-emoji">🔢</span>
+      <h3>Portion Control</h3>
+      <p>Reduce roti to 2 instead of 4, rice to 1 small bowl. No starvation — just smart sizing.</p>
+    </div>
+    <div class="rule-card">
+      <span class="rule-emoji">💧</span>
+      <h3>Drink More Water</h3>
+      <p>8–10 glasses of water daily. Drink 1 glass 20 min before every meal to reduce hunger naturally.</p>
+    </div>
+    <div class="rule-card">
+      <span class="rule-emoji">🚶</span>
+      <h3>Walk 30 Minutes</h3>
+      <p>Just a brisk walk — morning or evening. No gym, no equipment. This alone boosts fat burn by 30%.</p>
+    </div>
+    <div class="rule-card">
+      <span class="rule-emoji">😴</span>
+      <h3>Sleep 7–8 Hours</h3>
+      <p>Poor sleep = more hunger hormones = weight gain. Quality sleep is your free fat-burning tool.</p>
+    </div>
+    <div class="rule-card">
+      <span class="rule-emoji">🍵</span>
+      <h3>Chai/Coffee Rules</h3>
+      <p>Max 2 cups/day. Use less sugar (½ tsp) or switch to jaggery. Avoid on empty stomach.</p>
+    </div>
+  </div>
+</div>
+
+<div class="sep"></div>
+
+<!-- WEEK PLAN -->
+<div class="section">
+  <div class="divider"></div>
+  <h2 class="section-title">Your 21-Day Meal Plan</h2>
+  <p class="section-sub">Tap a week to see your daily meals. All meals use easy-to-find, affordable ingredients.</p>
+
+  <div class="tabs">
+    <div class="tab active" onclick="showWeek('week1', this)">Week 1 — Reset</div>
+    <div class="tab" onclick="showWeek('week2', this)">Week 2 — Burn</div>
+    <div class="tab" onclick="showWeek('week3', this)">Week 3 — Transform</div>
+  </div>
+
+  <!-- WEEK 1 -->
+  <div id="week1" class="week-content active">
+    <div class="day-grid">
+
+      <div class="day-card">
+        <div class="day-header"><h3>Monday &amp; Thursday</h3><span class="day-tag">Detox Days</span></div>
+        <div class="meals">
+          <div class="meal"><div class="meal-label">Morning 7 AM</div><div class="meal-name">Warm Lemon Water</div><div class="meal-desc">1 glass, before anything else</div></div>
+          <div class="meal"><div class="meal-label">Breakfast 9 AM</div><div class="meal-name">Daliya + Curd</div><div class="meal-desc">1 bowl daliya, 1 small katori curd</div></div>
+          <div class="meal"><div class="meal-label">Lunch 1:30 PM</div><div class="meal-name">2 Roti + Dal + Sabzi</div><div class="meal-desc">Moong dal, seasonal vegetable</div></div>
+          <div class="meal"><div class="meal-label">Evening 4 PM</div><div class="meal-name">Chai + Handful Nuts</div><div class="meal-desc">1 cup chai, 5–6 almonds or walnuts</div></div>
+          <div class="meal"><div class="meal-label">Dinner 7:30 PM</div><div class="meal-name">Vegetable Soup + 1 Roti</div><div class="meal-desc">Light, clear vegetable soup</div></div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header"><h3>Tuesday &amp; Friday</h3><span class="day-tag">Rice Day</span></div>
+        <div class="meals">
+          <div class="meal"><div class="meal-label">Morning 7 AM</div><div class="meal-name">Jeera Water</div><div class="meal-desc">Boil jeera in water, drink warm</div></div>
+          <div class="meal"><div class="meal-label">Breakfast 9 AM</div><div class="meal-name">2 Egg / Paneer Toast</div><div class="meal-desc">Whole wheat bread, no butter</div></div>
+          <div class="meal"><div class="meal-label">Lunch 1:30 PM</div><div class="meal-name">Brown Rice + Dal + Salad</div><div class="meal-desc">1 small bowl rice, 1 katori dal</div></div>
+          <div class="meal"><div class="meal-label">Evening 4 PM</div><div class="meal-name">Fruit (any 1)</div><div class="meal-desc">Apple, pear, guava, or orange</div></div>
+          <div class="meal"><div class="meal-label">Dinner 7:30 PM</div><div class="meal-name">2 Roti + Sabzi</div><div class="meal-desc">Light sabzi, no heavy gravy</div></div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header"><h3>Wednesday &amp; Saturday</h3><span class="day-tag">Protein Days</span></div>
+        <div class="meals">
+          <div class="meal"><div class="meal-label">Morning 7 AM</div><div class="meal-name">Warm Water + Honey</div><div class="meal-desc">1 tsp honey, 1 glass warm water</div></div>
+          <div class="meal"><div class="meal-label">Breakfast 9 AM</div><div class="meal-name">Moong Dal Chilla</div><div class="meal-desc">2 chillas with green chutney</div></div>
+          <div class="meal"><div class="meal-label">Lunch 1:30 PM</div><div class="meal-name">2 Roti + Chana Masala</div><div class="meal-desc">Kala or kabuli chana, light spice</div></div>
+          <div class="meal"><div class="meal-label">Evening 4 PM</div><div class="meal-name">Buttermilk (Chaas)</div><div class="meal-desc">Plain, with jeera &amp; mint</div></div>
+          <div class="meal"><div class="meal-label">Dinner 7:30 PM</div><div class="meal-name">Khichdi</div><div class="meal-desc">Moong dal khichdi, light &amp; filling</div></div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header"><h3>Sunday</h3><span class="day-tag">Flex Day</span></div>
+        <div class="meals">
+          <div class="meal"><div class="meal-label">Morning 7 AM</div><div class="meal-name">Lemon Water</div><div class="meal-desc">Start the same, always</div></div>
+          <div class="meal"><div class="meal-label">Breakfast 9 AM</div><div class="meal-name">Poha or Upma</div><div class="meal-desc">With peanuts, 1 cup chai allowed</div></div>
+          <div class="meal"><div class="meal-label">Lunch 1:30 PM</div><div class="meal-name">Family Meal — Half Portion</div><div class="meal-desc">Whatever is cooked, eat half</div></div>
+          <div class="meal"><div class="meal-label">Evening 4 PM</div><div class="meal-name">Coffee (no sugar) + Fruit</div><div class="meal-desc">Black coffee or with low-fat milk</div></div>
+          <div class="meal"><div class="meal-label">Dinner 7:30 PM</div><div class="meal-name">Dal Rice (1 bowl)</div><div class="meal-desc">Simple, comforting, light</div></div>
+        </div>
+      </div>
+
+    </div>
+    <div class="tip-banner">
+      <span class="tip-icon">💡</span>
+      <div><strong>Week 1 Focus: Build the Habit</strong><p>Don't worry about perfection. The goal this week is just to eat on time and drink enough water. These 2 habits alone can help you lose 1–2 kg this week.</p></div>
+    </div>
+  </div>
+
+  <!-- WEEK 2 -->
+  <div id="week2" class="week-content">
+    <div class="day-grid">
+
+      <div class="day-card">
+        <div class="day-header"><h3>Monday &amp; Thursday</h3><span class="day-tag">Fat Burn Days</span></div>
+        <div class="meals">
+          <div class="meal"><div class="meal-label">Morning 7 AM</div><div class="meal-name">Methi Water</div><div class="meal-desc">Soak methi seeds overnight, drink water</div></div>
+          <div class="meal"><div class="meal-label">Breakfast 9 AM</div><div class="meal-name">Oats Cheela</div><div class="meal-desc">2 oat cheelas with tomato chutney</div></div>
+          <div class="meal"><div class="meal-label">Lunch 1:30 PM</div><div class="meal-name">1 Roti + Dal + Salad</div><div class="meal-desc">Reduce roti by 1, add big salad</div></div>
+          <div class="meal"><div class="meal-label">Evening 4 PM</div><div class="meal-name">Green Tea + Makhana</div><div class="meal-desc">1 cup green tea, 1 handful makhana</div></div>
+          <div class="meal"><div class="meal-label">Dinner 7:30 PM</div><div class="meal-name">Palak Sabzi + 1 Roti</div><div class="meal-desc">No heavy cream or butter</div></div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header"><h3>Tuesday &amp; Friday</h3><span class="day-tag">Protein Focus</span></div>
+        <div class="meals">
+          <div class="meal"><div class="meal-label">Morning 7 AM</div><div class="meal-name">Ajwain Water</div><div class="meal-desc">Boosts digestion &amp; metabolism</div></div>
+          <div class="meal"><div class="meal-label">Breakfast 9 AM</div><div class="meal-name">Sprouts Chaat</div><div class="meal-desc">Mixed sprouts with lemon &amp; spices</div></div>
+          <div class="meal"><div class="meal-label">Lunch 1:30 PM</div><div class="meal-name">2 Roti + Rajma</div><div class="meal-desc">Light rajma, less oil, no rice today</div></div>
+          <div class="meal"><div class="meal-label">Evening 4 PM</div><div class="meal-name">Curd (plain)</div><div class="meal-desc">1 bowl with a pinch of jeera</div></div>
+          <div class="meal"><div class="meal-label">Dinner 7:30 PM</div><div class="meal-name">Vegetable Khichdi</div><div class="meal-desc">Add more veggies, less rice</div></div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header"><h3>Wednesday &amp; Saturday</h3><span class="day-tag">Light Days</span></div>
+        <div class="meals">
+          <div class="meal"><div class="meal-label">Morning 7 AM</div><div class="meal-name">Cucumber Water</div><div class="meal-desc">Sliced cucumber in 1 litre water, sip all morning</div></div>
+          <div class="meal"><div class="meal-label">Breakfast 9 AM</div><div class="meal-name">2 Besan Chilla</div><div class="meal-desc">With mint chutney, no ghee</div></div>
+          <div class="meal"><div class="meal-label">Lunch 1:30 PM</div><div class="meal-name">Brown Rice + Curd + Pickle</div><div class="meal-desc">1 small bowl, light &amp; cooling</div></div>
+          <div class="meal"><div class="meal-label">Evening 4 PM</div><div class="meal-name">1 Banana</div><div class="meal-desc">Natural energy, keeps you full</div></div>
+          <div class="meal"><div class="meal-label">Dinner 7:30 PM</div><div class="meal-name">Soup + Salad</div><div class="meal-desc">Tomato or mixed veg soup, no bread</div></div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header"><h3>Sunday</h3><span class="day-tag">Maintenance</span></div>
+        <div class="meals">
+          <div class="meal"><div class="meal-label">Morning 7 AM</div><div class="meal-name">Lemon + Ginger Water</div><div class="meal-desc">Great for immunity &amp; fat burn</div></div>
+          <div class="meal"><div class="meal-label">Breakfast 9 AM</div><div class="meal-name">Idli + Sambhar</div><div class="meal-desc">3 idlis, light sambhar, no coconut chutney</div></div>
+          <div class="meal"><div class="meal-label">Lunch 1:30 PM</div><div class="meal-name">2 Roti + Any Dal Sabzi</div><div class="meal-desc">Keep it home-cooked, minimal oil</div></div>
+          <div class="meal"><div class="meal-label">Evening 4 PM</div><div class="meal-name">Chai + 5 Almonds</div><div class="meal-desc">Enjoy — you earned it!</div></div>
+          <div class="meal"><div class="meal-label">Dinner 7:30 PM</div><div class="meal-name">1 Roti + Curd Sabzi</div><div class="meal-desc">Dahi wali sabzi, light &amp; probiotic</div></div>
+        </div>
+      </div>
+
+    </div>
+    <div class="tip-banner">
+      <span class="tip-icon">🔥</span>
+      <div><strong>Week 2 Focus: Increase Movement</strong><p>Add 5 minutes to your walk every day. Try to drink 2 glasses of warm water in the morning. Most people lose 1.5–2.5 kg this week. You should feel lighter and have more energy.</p></div>
+    </div>
+  </div>
+
+  <!-- WEEK 3 -->
+  <div id="week3" class="week-content">
+    <div class="day-grid">
+
+      <div class="day-card">
+        <div class="day-header"><h3>Monday &amp; Thursday</h3><span class="day-tag">Power Days</span></div>
+        <div class="meals">
+          <div class="meal"><div class="meal-label">Morning 7 AM</div><div class="meal-name">Haldi + Milk</div><div class="meal-desc">Golden milk, anti-inflammatory</div></div>
+          <div class="meal"><div class="meal-label">Breakfast 9 AM</div><div class="meal-name">High-Protein Breakfast</div><div class="meal-desc">Paneer bhurji (50g) + 1 roti</div></div>
+          <div class="meal"><div class="meal-label">Lunch 1:30 PM</div><div class="meal-name">2 Roti + Chana Dal + Salad</div><div class="meal-desc">Big colourful salad, lemon dressing</div></div>
+          <div class="meal"><div class="meal-label">Evening 4 PM</div><div class="meal-name">Roasted Chana</div><div class="meal-desc">1 small bowl, great snack</div></div>
+          <div class="meal"><div class="meal-label">Dinner 7:30 PM</div><div class="meal-name">Moong Soup + 1 Roti</div><div class="meal-desc">Keep dinner lightest of all meals</div></div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header"><h3>Tuesday &amp; Friday</h3><span class="day-tag">Cleanse Days</span></div>
+        <div class="meals">
+          <div class="meal"><div class="meal-label">Morning 7 AM</div><div class="meal-name">Aloe Vera Juice</div><div class="meal-desc">1 tbsp in 1 glass water (optional)</div></div>
+          <div class="meal"><div class="meal-label">Breakfast 9 AM</div><div class="meal-name">Fruit Bowl + Curd</div><div class="meal-desc">Seasonal fruits, 1 bowl curd</div></div>
+          <div class="meal"><div class="meal-label">Lunch 1:30 PM</div><div class="meal-name">Brown Rice + Sambar</div><div class="meal-desc">South Indian style, healthy &amp; filling</div></div>
+          <div class="meal"><div class="meal-label">Evening 4 PM</div><div class="meal-name">Green Tea (no sugar)</div><div class="meal-desc">With mint or lemon for taste</div></div>
+          <div class="meal"><div class="meal-label">Dinner 7:30 PM</div><div class="meal-name">Light Khichdi</div><div class="meal-desc">Very simple, easy to digest</div></div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header"><h3>Wednesday &amp; Saturday</h3><span class="day-tag">Final Push</span></div>
+        <div class="meals">
+          <div class="meal"><div class="meal-label">Morning 7 AM</div><div class="meal-name">Jeera + Methi Water</div><div class="meal-desc">Combined detox drink</div></div>
+          <div class="meal"><div class="meal-label">Breakfast 9 AM</div><div class="meal-name">Dalia Upma</div><div class="meal-desc">With mixed veggies, no oil excess</div></div>
+          <div class="meal"><div class="meal-label">Lunch 1:30 PM</div><div class="meal-name">1 Roti + Palak Paneer</div><div class="meal-desc">Light version, less cream</div></div>
+          <div class="meal"><div class="meal-label">Evening 4 PM</div><div class="meal-name">Coconut Water</div><div class="meal-desc">Natural electrolytes, very hydrating</div></div>
+          <div class="meal"><div class="meal-label">Dinner 7:30 PM</div><div class="meal-name">Vegetable Soup</div><div class="meal-desc">No roti tonight — give digestion a rest</div></div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-header"><h3>Sunday — Day 21 🎉</h3><span class="day-tag">Celebration!</span></div>
+        <div class="meals">
+          <div class="meal"><div class="meal-label">Morning 7 AM</div><div class="meal-name">Warm Lemon Water</div><div class="meal-desc">Same as Day 1 — full circle!</div></div>
+          <div class="meal"><div class="meal-label">Breakfast 9 AM</div><div class="meal-name">Your Favourite Healthy Breakfast</div><div class="meal-desc">Poha, upma, chilla — your choice</div></div>
+          <div class="meal"><div class="meal-label">Lunch 1:30 PM</div><div class="meal-name">Celebrate — 1 Small Cheat</div><div class="meal-desc">1 favourite food, small portion only</div></div>
+          <div class="meal"><div class="meal-label">Evening 4 PM</div><div class="meal-name">Chai with Family ☕</div><div class="meal-desc">You've earned this. Enjoy!</div></div>
+          <div class="meal"><div class="meal-label">Dinner 7:30 PM</div><div class="meal-name">Light Dal + 1 Roti</div><div class="meal-desc">Keep it simple, end strong</div></div>
+        </div>
+      </div>
+
+    </div>
+    <div class="tip-banner">
+      <span class="tip-icon">🏆</span>
+      <div><strong>Week 3 Focus: Lock In the Lifestyle</strong><p>You've already built habits in weeks 1 & 2. Now focus on sleep quality and consistency. By Day 21, most people lose 3–5 kg total. More importantly, you'll feel energetic, less bloated, and in control of your eating.</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="sep"></div>
+
+<!-- FOODS -->
+<div class="section">
+  <div class="divider"></div>
+  <h2 class="section-title">What to Eat &amp; What to Avoid</h2>
+  <p class="section-sub">Simple guidance — no complicated calorie counting needed.</p>
+  <div class="foods-grid">
+    <div class="foods-col">
+      <div class="foods-col-header green-header">✅ Eat More Of These</div>
+      <div class="foods-list">
+        <div class="food-item"><span class="dot green-dot"></span>Dal (all types — moong, masoor, chana)</div>
+        <div class="food-item"><span class="dot green-dot"></span>Seasonal vegetables (sabzi)</div>
+        <div class="food-item"><span class="dot green-dot"></span>Whole wheat roti (2–3 max per meal)</div>
+        <div class="food-item"><span class="dot green-dot"></span>Brown rice or small white rice portion</div>
+        <div class="food-item"><span class="dot green-dot"></span>Curd / buttermilk / chaas</div>
+        <div class="food-item"><span class="dot green-dot"></span>Fruits (banana, apple, guava, papaya)</div>
+        <div class="food-item"><span class="dot green-dot"></span>Sprouts, makhana, roasted chana</div>
+        <div class="food-item"><span class="dot green-dot"></span>Eggs or paneer (50g per meal)</div>
+        <div class="food-item"><span class="dot green-dot"></span>Soups — vegetable, dal, tomato</div>
+        <div class="food-item"><span class="dot green-dot"></span>Green tea, jeera/methi water</div>
+      </div>
+    </div>
+    <div class="foods-col">
+      <div class="foods-col-header red-header">❌ Reduce These Significantly</div>
+      <div class="foods-list">
+        <div class="food-item"><span class="dot red-dot"></span>Maida (white flour) — bread, naan, puri</div>
+        <div class="food-item"><span class="dot red-dot"></span>Fried foods — samosa, pakora, chips</div>
+        <div class="food-item"><span class="dot red-dot"></span>Cold drinks, soda, packaged juices</div>
+        <div class="food-item"><span class="dot red-dot"></span>Sugar — cut to ½ tsp max per cup</div>
+        <div class="food-item"><span class="dot red-dot"></span>Late night eating after 8 PM</div>
+        <div class="food-item"><span class="dot red-dot"></span>Heavy cream curries, butter naan</div>
+        <div class="food-item"><span class="dot red-dot"></span>Sweets &amp; mithai (weekdays especially)</div>
+        <div class="food-item"><span class="dot red-dot"></span>Excess oil in cooking (use 1 tsp per dish)</div>
+        <div class="food-item"><span class="dot red-dot"></span>Packaged biscuits &amp; namkeen</div>
+        <div class="food-item"><span class="dot red-dot"></span>More than 2 cups of chai or coffee</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="sep"></div>
+
+<!-- LIFESTYLE -->
+<div class="section">
+  <div class="divider"></div>
+  <h2 class="section-title">Daily Lifestyle Habits</h2>
+  <p class="section-sub">These habits work while you sleep, walk, and live your normal life.</p>
+  <div class="lifestyle-grid">
+    <div class="ls-card">
+      <div class="ls-icon">🌅</div>
+      <h3>Morning Routine</h3>
+      <p>Wake up → drink 2 glasses of warm/lemon water → go for a 30-min walk → eat breakfast within 1 hour of waking.</p>
+    </div>
+    <div class="ls-card">
+      <div class="ls-icon">🚶‍♀️</div>
+      <h3>Movement</h3>
+      <p>30-min brisk walk daily. Take stairs instead of lift. Walk 10 mins after lunch or dinner. That's all you need.</p>
+    </div>
+    <div class="ls-card">
+      <div class="ls-icon">💧</div>
+      <h3>Hydration</h3>
+      <p>8–10 glasses of water. 1 glass before each meal, 1 glass after waking. Reduces appetite naturally by 20%.</p>
+    </div>
+    <div class="ls-card">
+      <div class="ls-icon">😴</div>
+      <h3>Sleep</h3>
+      <p>Sleep by 10:30 PM, wake by 6:30 AM. No phone 30 mins before bed. Sleep is when your body burns fat.</p>
+    </div>
+    <div class="ls-card">
+      <div class="ls-icon">🍽️</div>
+      <h3>Meal Timing</h3>
+      <p>Breakfast 8–9 AM, Lunch 1–2 PM, Snack 4 PM, Dinner 7–8 PM. No food after 8:30 PM.</p>
+    </div>
+    <div class="ls-card">
+      <div class="ls-icon">🧘</div>
+      <h3>Stress Control</h3>
+      <p>Stress causes weight gain. 5 mins of deep breathing daily. Avoid eating when stressed — drink water first.</p>
+    </div>
+  </div>
+</div>
+
+<div class="sep"></div>
+
+<!-- PROGRESS OVERVIEW -->
+<div class="section">
+  <div class="divider"></div>
+  <h2 class="section-title">What to Expect Each Week</h2>
+  <p class="section-sub">Real, honest results based on your Indian lifestyle.</p>
+  <div class="weeks-strip">
+    <div class="week-strip-card">
+      <div class="wk-num">01</div>
+      <div class="wk-title">Week 1 — Reset</div>
+      <div class="wk-desc">Your body adjusts to meal timings. Reduced bloating. Feel lighter. Expected weight loss: <strong>1–2 kg</strong> (mostly water weight + reduced bloating).</div>
+    </div>
+    <div class="week-strip-card">
+      <div class="wk-num">02</div>
+      <div class="wk-title">Week 2 — Burn</div>
+      <div class="wk-desc">Metabolism speeds up. Fat burning begins. More energy through the day. Expected weight loss: <strong>1.5–2 kg</strong> actual fat reduction.</div>
+    </div>
+    <div class="week-strip-card">
+      <div class="wk-num">03</div>
+      <div class="wk-title">Week 3 — Transform</div>
+      <div class="wk-desc">Body enters efficient fat-burning mode. Skin clears, digestion improves. Total expected: <strong>3–5 kg</strong> in 21 days.</div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <strong>21-Day Indian Weight Loss Plan</strong>
+  Made for real Indian families · No gym · No food guilt · Just results
+  <br><br>
+  ⚠️ This is a general wellness guide. Consult a doctor if you have diabetes, BP, or any health condition.
+</footer>
+
+<script>
+  function showWeek(weekId, tabEl) {
+    document.querySelectorAll('.week-content').forEach(w => w.classList.remove('active'));
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    document.getElementById(weekId).classList.add('active');
+    tabEl.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
